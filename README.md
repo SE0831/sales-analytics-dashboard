@@ -1,0 +1,2 @@
+# sales-analytics-dashboard
+売上データを可視化する分析ダッシュボード。Chart.jsを使用した美しいグラフとPDF出力機能付き
